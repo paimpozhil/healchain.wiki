@@ -1,0 +1,21 @@
+Welcome to the healchain wiki!
+
+
+
+## Full Feature List
+
+* HL1:** Add public health info & generate QR code to connect with hyperledger**
+* HL2: Add emergency contact numbers
+* HL3: **Hospitals/Labs to upload report file / report text in hyperledger**
+* HL4: Send PUSH notification to friends upon SOS
+* HL5: Send pickup alert to near by ambulance
+* HL6: Broadcast Blood Needed Requests across toshi network
+
+* ETH1: **Generate HEAL ERC20 Tokens**
+* ETH2: Govt to distribute tokens to Hospitals
+* ETH3: **Donate blood & get rebates in HEAL Tokens**
+* ETH4: Pay medical checkup bills in HEAL Tokens
+* ETH5: Send HEAL Tokens to friends & family
+
+
+
